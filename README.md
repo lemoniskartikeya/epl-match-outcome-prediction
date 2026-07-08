@@ -25,6 +25,8 @@ The project focuses on feature engineering, preventing data leakage, and buildin
   * 2021–22
   * 2022–23
   * 2023–24
+  * 2024-25
+  * 2025-26
 
 The dataset includes information such as:
 
