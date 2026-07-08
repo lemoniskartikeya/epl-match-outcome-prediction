@@ -125,8 +125,7 @@ Potential enhancements include:
 ## Repository Structure
 
 ```text
-.
-├── football_prediction.ipynb
+├── epl_match_prediction.ipynb
 ├── README.md
 ├── requirements.txt
 └── data/
@@ -134,7 +133,9 @@ Potential enhancements include:
     ├── E0_2021.csv
     ├── E0_2122.csv
     ├── E0_2223.csv
-    └── E0_2324.csv
+    ├── E0_2324.csv
+    ├── E0_2425.csv
+    └── E0_2526.csv
 ```
 
 ---
